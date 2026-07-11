@@ -9,3 +9,21 @@
     padding: 20px;
     border-radius: 10px;
 }
+
+#site-header {
+    background-color: rgb(73, 9, 224);
+    font-size: 24px;
+    font-weight: bold;
+    color: #1cbe24;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.big-text {
+    font-size: 20px !important;
+    color: #d03948 !important;
+    text-align: center !important;
+    padding: 20px !important;
+    border-radius: 10px;
+}
