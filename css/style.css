@@ -1,5 +1,11 @@
 /* App Header */
 
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
 #app-header {
     background-color: rgb(210, 25, 25);
     font-size: 24px;
@@ -53,7 +59,7 @@ p {
     margin-left: auto;
     margin-right: auto;
     padding: 20px;
-    display: flex;
+    display: inline-block;
     justify-content: center;
     align-items: center;
     text-align: center;
