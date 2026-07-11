@@ -27,3 +27,35 @@
     padding: 20px !important;
     border-radius: 10px;
 }
+
+p {
+    border-color: #20cf29;
+    border-width: 5px;
+    border-style: dotted;
+    border-radius: 10px;
+    height: 50px;
+    text-align: center;
+
+}
+
+.box {
+    background-color: rgb(255, 20, 147);
+    font-size: 16px;
+    font-weight: bold;
+    color: #0a0a0a;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    height: 50px;
+    width: 50px;
+    margin: 20px;
+    border: 10px solid #000;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
